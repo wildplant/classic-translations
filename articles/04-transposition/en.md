@@ -2,8 +2,8 @@
 
 - **Author**: C. S. Lewis（C. S. 路易斯）
 - **Year & Occasion**: 1944 · 1944年5月28日（圣灵降临节）于牛津大学曼斯菲尔德学院小教堂演讲
-- **Book Chapter**: 《荣耀之重：暨其他演讲》第四篇（新译《高下转调》 / 旧译《高下转换》）
-- **Source**: 1944 曼斯菲尔德学院布道稿增订全本（含 §19–25 论望德与地牢画师寓言，已校补 1949 初刊删节版缺失）
+- **Book Chapter**: 《荣耀之重：暨其他演讲》第四篇（新译《高下移调》 / 旧译《高下转换》）
+- **Source**: 含 §20–27（论望德与地牢画师寓言）的较长文本；1949 年 Bles 初版不含此八段，§20–27 英文尚未与权威印本逐字复核
 
 ---
 
@@ -39,7 +39,7 @@ Where we tend to go wrong is in assuming that if there is to be a correspondence
 
 As the examples show we are all quite familiar with this kind of transposition or adaptation from a richer to a poorer medium. The most familiar example of all is the art of drawing. The problem here is to represent a three-dimensional world on a flat sheet of paper. The solution is perspective, and perspective means that we must give more than one value to a two-dimensional shape. Thus in a drawing of a cube we use an acute angle to represent what is a right angle in the real world. But elsewhere an acute angle on the paper may represent what was already an acute angle in the real world: for example, the point of a spear on the gable of a house. The very same shape which you must draw to give the illusion of a straight road receding from the spectator is also the shape you draw for a dunces’ cap. As with the lines, so with the shading. Your brightest light in the picture is, in literal fact, only plain white paper: and this must do for the sun, or a lake in evening light, or snow, or human flesh.
 
-## §12–13 · Knowing from Above and the Sacramental Relation
+## §12–14 · Knowing from Above and the Sacramental Relation
 
 I now make two comments on the instances of Transposition which are already before us:
 
@@ -47,23 +47,23 @@ I now make two comments on the instances of Transposition which are already befo
 
 (2) It is of some importance to notice that the word *symbolism* is not adequate in all cases to cover the relation between the higher medium and its transposition in the lower. It covers some cases perfectly, but not others. Thus the relation between speech and writing is one of symbolism. The written characters exist solely for the eye, the spoken words solely for the ear. There is complete discontinuity between them. They are not like one another, nor does the one cause the other to be. The one is simply *a sign* of the other and signifies it by a convention. But a picture is not related to the visible world in just that way. Pictures are part of the visible world themselves and represent it only by being part of it. Their visibility has the same source as its. The suns and lamps in pictures seem to shine only because real suns or lamps shine on them: that is, they seem to shine a great deal because they really shine a little in reflecting their archetypes. The sunlight in a picture is therefore not related to real sunlight simply as written words are to spoken. It is a sign, but also something more than a sign: and only a sign because it is also more than a sign, because in it the thing signified is really in a certain mode present. If I had to name the relation I should call it not symbolical but sacramental. But in the case we started from—that of emotion and sensation—we are even further beyond mere symbolism. For there, as we have seen, the very same sensation does not merely accompany, nor merely signify, diverse and opposite emotions, but becomes part of them. The emotion descends bodily, as it were, into the sensation and digests, transforms, transubstantiates it, so that the same thrill along the nerves *is* delight or *is* agony.
 
-## §14 · Digression: Mind, Brain, and Transposition
+## §15 · Digression: Mind, Brain, and Transposition
 
 I am not going to maintain that what I call Transposition is the only possible mode whereby a poorer medium can respond to a richer: but I claim that it is very hard to imagine any other. It is therefore, at the very least, not improbable that Transposition occurs whenever the higher reproduces itself in the lower. Thus, to digress for a moment, it seems to me very likely that the real relation between mind and body is one of Transposition. We are certain that, in this life at any rate, thought is intimately connected with the brain. The theory that thought therefore is merely a movement in the brain is, in my opinion, nonsense; for if so, that theory itself would be merely a movement, an event among atoms, which may have speed and direction but of which it would be meaningless to use the words “true” or “false”. We are driven then to some kind of correspondence. But if we assume a one-for-one correspondence this means that we have to attribute an almost unbelievable complexity and variety of events to the brain. But I submit that a one-for-one relation is probably quite unnecessary. All our examples suggest that the brain can respond—in a sense, adequately and exquisitely correspond—to the seemingly infinite variety of consciousness without providing one single physical modification for each single modification of consciousness.
 
-## §15–16 · Spirit and Nature: From Below vs. From Above
+## §16–17 · Spirit and Nature: From Below vs. From Above
 
 But that is a digression. Let us now return to our original question, about Spirit and Nature, God and Man. Our problem was that in what claims to be our spiritual life all the elements of our natural life recur: and, what is worse, it looks at first glance as if no other elements were present. We now see that if the spiritual is richer than the natural (as no one who believes in its existence would deny) then this is exactly what we should expect. And the sceptic’s conclusion that the so-called spiritual is really derived from the natural, that it is a mirage or projection or imaginary extension of the natural, is also exactly what we should expect; for, as we have seen, this is the mistake which an observer who knew only the lower medium would be bound to make in every case of Transposition. The brutal man never can by analysis find anything but lust in love; the Flatlander never can find anything but flat shapes in a picture; physiology never can find anything in thought except twitchings of the grey matter. It is no good browbeating the critic who approaches a Transposition from below. On the evidence available to him his conclusion is the only one possible.
 
 Everything is different when you approach the Transposition from above, as we all do in the case of emotion and sensation or of the three-dimensional world and pictures, and as the spiritual man does in the case we are considering. Those who spoke with tongues, as St. Paul did, can well understand how that holy phenomenon differed from the hysterical phenomenon—although be it remembered, they were in a sense exactly the same phenomenon, just as the very same sensation came to Pepys in love, in the enjoyment of music, and in sickness. Spiritual things are spiritually discerned. The spiritual man judges all things and is judged of none.
 
-## §17–18 · Our Dim Knowledge and the Peril of Introspection
+## §18–19 · Our Dim Knowledge and the Peril of Introspection
 
 But who dares claim to be a spiritual man? In the full sense, none of us. And yet we are somehow aware that we approach from above, or from inside, at least some of those Transpositions which embody the Christian life in this world. With whatever sense of unworthiness, with whatever sense of audacity, we must affirm that we know a little of the higher system which is being transposed. In a way the claim we are making is not a very startling one. We are only claiming to know that our apparent devotion, whatever else it may have been, was not simply erotic, or that our apparent desire for Heaven, whatever else it may have been, was not simply a desire for longevity or jewelry or social splendours. Perhaps we have never really attained at all to what St. Paul would describe as spiritual life. But at the very least we know, in some dim and confused way, that we were trying to use natural acts and images and language with a new value, have at least desired a repentance which was not merely prudential and a love which was not self-centred. At the worst, we know enough of the spiritual to know that we have fallen short of it: as if the picture knew enough of the three-dimensional world to be aware that it was flat.
 
 It is not only for humility’s sake (that, of course) that we must emphasize the dimness of our knowledge. I suspect that, save by God’s direct miracle, spiritual experience can never abide introspection. If even our emotions will not do so, (since the attempt to find out what we are now *feeling* yields nothing more than a physical sensation) much less will the operations of the Holy Ghost. The attempt to discover by introspective analysis our own spiritual condition is to me a horrible thing which reveals, at best, not the secrets of God’s spirit and ours, but their transpositions in intellect, emotion and imagination, and which at worst may be the quickest road to presumption or despair.
 
-## §19–22 · Transposition and the Theological Virtue of Hope
+## §20–23 · Transposition and the Theological Virtue of Hope
 
 I believe that this doctrine of Transposition provides for most of us a background very much needed for the theological virtue of Hope. We can hope only for what we can desire. And the trouble is that any adult and philosophically respectable notion we can form of Heaven is forced to deny of that state most of the things our nature desires. There is no doubt a blessedly ingenuous faith, a child’s or a savage’s faith which finds no difficulty. It accepts without awkward questionings the harps and golden streets and the family reunions pictured by hymn writers. Such a faith is deceived, yet, in the deepest sense, not deceived, for while it errs in mistaking symbol for fact, yet it apprehends Heaven as joy and plenitude and love. But it is impossible for most of us. And we must not try, by artifice, to make ourselves more naïf than we are. A man does not “become as a little child” by aping childhood. Hence our notion of Heaven involves perpetual negations: no food, no drink, no sex, no movement, no mirth, no events, no time, no art.
 
@@ -73,7 +73,7 @@ Thus the negatives have, so to speak, an unfair advantage in every competition w
 
 We must not allow this to happen if we can possibly prevent it. We must believe—and therefore in some degree imagine—that every negation will be only the reverse side of a fulfilling. And we must mean by that the fulfilling, precisely, of our humanity, not our transformation into angels nor our absorption into Deity. For though we shall be “as the angels” and made " like unto" our Master, I think this means “like with the likeness proper to men" as different instruments that play the same air but each in its own fashion. How far the life of the risen man will be sensory, we do not know. But I surmise that it will differ from the sensory life we know here, not as emptiness differs from water or water from wine but as a flower differs from a bulb or a cathedral from an architect’s drawing. And it is here that Transposition helps me.
 
-## §23–25 · The Parable of the Dungeon and the Pencil Lines
+## §24–27 · The Parable of the Dungeon and the Pencil Lines
 
 Let us construct a fable. Let us picture a woman thrown into a dungeon. There she bears and rears a son. He grows up seeing nothing but the dungeon walls, the straw on the floor, and a little patch of the sky seen through the grating, which is too high up to show anything except sky. This unfortunate woman was an artist, and when they imprisoned her she managed to bring with her a drawing pad and a box of pencils. As she never loses the hope of deliverance, she is constantly teaching her son about that outer world which he has never seen.
 
@@ -83,7 +83,7 @@ So with us. “We know not what we shall be”; but we may be sure we shall be m
 
 You can put it whichever way you please. You can say that by Transposition our humanity, senses and all, can be made the vehicle of beatitude. Or you can say that the heavenly bounties by Transposition are embodied during this life in our temporal experience. But the second way is the better. It is the present life which is the diminution, the symbol, the etiolated, the (as it were) “vegetarian” substitute. If flesh and blood cannot inherit the Kingdom, that is not because they are too solid, too gross, too distinct, too “illustrious with being.” They are too flimsy, too transitory, too phantasmal.
 
-## §26–29 · Four Points: Development, Incarnation, Reductionism, Resurrection
+## §28–32 · Four Points: Development, Incarnation, Reductionism, Resurrection
 
 With this my case, as the lawyers say, is complete. But I have just four points to add:
 

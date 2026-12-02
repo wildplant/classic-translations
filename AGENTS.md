@@ -34,18 +34,26 @@ classic-translations/
 │   │   ├── en.md              # 构建脚本自动生成的英文底本文稿 Markdown
 │   │   ├── new-zh.md          # 构建脚本自动生成的 2026 纯净新译本 Markdown
 │   │   └── old-zh.md          # 构建脚本自动生成的旧译本归档 Markdown
-│   └── 02-membership/         # 《互为肢体》（旧译《和而不同》）
-│       ├── data.json
-│       ├── en.md
-│       ├── new-zh.md
-│       └── old-zh.md
+│   ├── 02-membership/         # 《互为肢体》（旧译《和而不同》）
+│   │   ├── data.json
+│   │   ├── en.md
+│   │   ├── new-zh.md
+│   │   ├── old-zh.md
+│   │   └── fluent-zh.md       # 2026 畅读译本 Markdown（data.json 中有 fluent_zh 字段时自动生成）
+│   ├── 03-learning-in-war-time/  # 《战时求学》（旧译《战时求学》）
+│   │   └── …                  # 文件构成同 02-membership
+│   └── 04-transposition/      # 《高下移调》（旧译《高下转换》）
+│       └── …                  # 文件构成同 02-membership
 ├── templates/
 │   ├── reader.html            # 三栏逐段对照研读器模板（含4套主题、全文检索、抽屉注释、分栏开关）
 │   └── index.html             # 书目总览主页模板
 └── dist/                      # 最终产物（每个 HTML 均为零依赖自包含单文件，可直接离线传阅）
     ├── index.html             # 研读馆总目录页
     ├── the-inner-ring.html    # 《核心圈》三栏逐段对照研读本
-    └── membership.html        # 《互为肢体》三栏逐段对照研读本
+    ├── membership.html        # 《互为肢体》逐段对照研读本（含畅读译本栏）
+    ├── learning-in-war-time.html  # 《战时求学》逐段对照研读本（含畅读译本栏）
+    ├── transposition.html     # 《高下移调》逐段对照研读本（含畅读译本栏）
+    └── articles/              # 各篇 Markdown 文稿的静态副本（构建时同步输出，供网页直接访问与下载）
 ```
 
 ### 常用命令
@@ -61,14 +69,16 @@ python3 build.py
 
 底本路径：`sources/荣耀之重_CS路易斯.epub`
 
-| 篇序 | 英文原题 | 演讲年份 | 2026 新译篇名 | 旧译篇名 | EPUB 正文文件 | EPUB 注释文件 | 状态 |
+| 篇序 | 英文原题 | 演讲年份 | 2026 新译篇名 | 旧译篇名 | EPUB 篇名页 | EPUB 正文与注释（同一文件） | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 一 | *The Weight of Glory* | 1941 | 荣耀之重 | 一 荣耀之重 | `OEBPS/Text/Section0004.xhtml` | `Section0005.xhtml` | 待译 |
 | 二 | *Learning in War-Time* | 1939 | **战时求学** | 二 战时求学 | `OEBPS/Text/Section0006.xhtml` | `Section0007.xhtml` | **已完成** (`03-learning-in-war-time`) |
 | 三 | *Why I Am Not a Pacifist* | 1940 | 我为何不是和平主义者 | 三 我缘何不是和平主义者 | `OEBPS/Text/Section0008.xhtml` | `Section0009.xhtml` | 待译 |
-| 四 | *Transposition* | 1944 | **高下转调** | 四 高下转换 | `OEBPS/Text/Section0010.xhtml` | `Section0011.xhtml` | **已完成** (`04-transposition`) |
+| 四 | *Transposition* | 1944 | **高下移调** | 四 高下转换 | `OEBPS/Text/Section0010.xhtml` | `Section0011.xhtml` | **已完成** (`04-transposition`) |
 | 五 | *Is Theology Poetry?* | 1944 | 神学是诗吗？ | 五 神学是诗？ | `OEBPS/Text/Section0012.xhtml` | `Section0013.xhtml` | 待译 |
 | 六 | *The Inner Ring* | 1944 | **核心圈** | 六 话圈内 | `OEBPS/Text/Section0014.xhtml` | `Section0015.xhtml` | **已完成** (`01-the-inner-ring`) |
 | 七 | *Membership* | 1945 | **互为肢体** | 七 和而不同 | `OEBPS/Text/Section0016.xhtml` | `Section0017.xhtml` | **已完成** (`02-membership`) |
 | 八 | *On Forgiveness* | 1947 | 论饶恕 | 八 论赦免 | `OEBPS/Text/Section0018.xhtml` | `Section0019.xhtml` | 待译 |
 | 九 | *A Slip of the Tongue* | 1956 | 说走了嘴 | 九 说漏了嘴 | `OEBPS/Text/Section0020.xhtml` | `Section0021.xhtml` | 待译 |
+
+注：每篇在 EPUB 中占两个文件，前一个只有篇名页（内含指向篇名注[1]的角标），后一个同时包含正文与篇末注释（正文角标 `#wN` 对应文末注释 `#mN`）。
