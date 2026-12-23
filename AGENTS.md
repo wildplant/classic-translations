@@ -42,7 +42,9 @@ classic-translations/
 │   │   └── fluent-zh.md       # 2026 畅读译本 Markdown（data.json 中有 fluent_zh 字段时自动生成）
 │   ├── 03-learning-in-war-time/  # 《战时求学》（旧译《战时求学》）
 │   │   └── …                  # 文件构成同 02-membership
-│   └── 04-transposition/      # 《高下移调》（旧译《高下转换》）
+│   ├── 04-transposition/      # 《高下移调》（旧译《高下转换》）
+│   │   └── …                  # 文件构成同 02-membership
+│   └── 05-the-weight-of-glory/  # 《荣耀之重》（旧译《荣耀之重》）
 │       └── …                  # 文件构成同 02-membership
 ├── templates/
 │   ├── reader.html            # 三栏逐段对照研读器模板（含4套主题、全文检索、抽屉注释、分栏开关）
@@ -53,6 +55,7 @@ classic-translations/
     ├── membership.html        # 《互为肢体》逐段对照研读本（含畅读译本栏）
     ├── learning-in-war-time.html  # 《战时求学》逐段对照研读本（含畅读译本栏）
     ├── transposition.html     # 《高下移调》逐段对照研读本（含畅读译本栏）
+    ├── the-weight-of-glory.html  # 《荣耀之重》逐段对照研读本（含畅读译本栏）
     └── articles/              # 各篇 Markdown 文稿的静态副本（构建时同步输出，供网页直接访问与下载）
 ```
 
@@ -71,7 +74,7 @@ python3 build.py
 
 | 篇序 | 英文原题 | 演讲年份 | 2026 新译篇名 | 旧译篇名 | EPUB 篇名页 | EPUB 正文与注释（同一文件） | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 一 | *The Weight of Glory* | 1941 | 荣耀之重 | 一 荣耀之重 | `OEBPS/Text/Section0004.xhtml` | `Section0005.xhtml` | 待译 |
+| 一 | *The Weight of Glory* | 1941 | **荣耀之重** | 一 荣耀之重 | `OEBPS/Text/Section0004.xhtml` | `Section0005.xhtml` | **已完成** (`05-the-weight-of-glory`) |
 | 二 | *Learning in War-Time* | 1939 | **战时求学** | 二 战时求学 | `OEBPS/Text/Section0006.xhtml` | `Section0007.xhtml` | **已完成** (`03-learning-in-war-time`) |
 | 三 | *Why I Am Not a Pacifist* | 1940 | 我为何不是和平主义者 | 三 我缘何不是和平主义者 | `OEBPS/Text/Section0008.xhtml` | `Section0009.xhtml` | 待译 |
 | 四 | *Transposition* | 1944 | **高下移调** | 四 高下转换 | `OEBPS/Text/Section0010.xhtml` | `Section0011.xhtml` | **已完成** (`04-transposition`) |
