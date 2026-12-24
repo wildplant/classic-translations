@@ -52,6 +52,18 @@
 | **The claims of Christ** | **基督的宣称** | 基督之呼召 | 指基督关于自己的宣称，是“三难论证”的前提。 |
 | **Sub-Christian** | **未及基督教的** | 准基督的 | 指尚未达到基督教，不是“近似基督教”。 |
 | **To prove (a sum)** | **验算** | 证明 | 算术用语。 |
+| **Conscience** | **良心** | 良知 | 依和合本（罗13:5）与通行译法；“良知”在经院学里对译另一个词 synderesis。 |
+| **Intuition / Platitude** | **直觉 / 老生常谈** | 直觉 / 共识 | 直觉须是好人从不怀疑的；platitude 通常带贬义，路易斯故意用来说道德的起点本应平淡无奇。 |
+| **Passion**（左右判断的） | **情感** | 偏激 / 激情 | 指恐惧、欲望、贪恋安逸等足以左右判断的强烈情感，不是言行过火。 |
+| **Civil society / Civil law** | **国家 / 国法** | 公民社会 / 民法 | 旧日用法；不是与政府相对的“公民社会”，也不是与刑法相对的“民法”。 |
+| **To serve in the wars** | **从军参战** | 战时服役 / 服役参战 / 披甲上阵 | 与《三十九条信纲》第 37 条用词相同，前后须用同一译法。 |
+| **Moral certainty / Mathematical certainty** | **道德上的确定性 / 数学上的确定性** | 道德确定性 / 数学确定性 | 经院学用语 certitudo moralis：足以据以行动，却不及数学证明的确定。 |
+| **Law of beneficence** | **行善的法则** | 与人为善律 | 《人之废》附录分为“普遍行善”与“特殊行善”两条。 |
+| **Special / general human authority; Divine Authority** | **特殊的 / 普遍的属人权威；属神的权威** | 人间专门权威 / 人间普遍权威；神圣权威 | 特殊的，指自己所属的社会；普遍的，指古今各民族的公论。 |
+| **Mortification / To mortify** | **治死** | 禁绝 / 抵制 / 克制 | 灵修用语，本于罗8:13、西3:5。 |
+| **Simpliciter / Secundum quid** | **单纯的 / 某种条件下的**（保留拉丁文） | 本身 / 特定 | 经院逻辑的一对术语。 |
+| **Minimising interpretation** | **淡化的解释** | 简化诠解 | 把主的要求往轻里说，不是“简化”。 |
+| **Patristic / Doctors** | **教父的 / 圣师** | 爱国 / 博士们 | Doctors 指教会尊奉的大神学家，如奥古斯丁、阿奎那。 |
 
 ---
 
@@ -95,3 +107,11 @@
 | *Christ emptied Himself of His glory to be Man.* | 《腓立比书》2:7 | **虚己，取了奴仆的形像，成为人的样式** | 基督牺牲祂的荣耀降卑为人 |
 | *The sun standing still upon Ajalon* | 《约书亚记》10:12–13 | **日头啊，你要停在基遍；月亮啊，你要止在亚雅仑谷**（路易斯把两句并作了一句） | 太阳止在亚雅仑谷 |
 | *Sit at the right hand of the Father* | 《马可福音》16:19 | **坐在神的右边** | 坐在圣父右边 |
+| *Whosoever shall smite thee on thy right cheek, turn to him the other also.* | 《马太福音》5:39 | **不要与恶人作对。有人打你的右脸，连左脸也转过来由他打** | 不要与恶人作对。有人打你的右脸，连左脸也转过来由他打 |
+| *Do violence to no man and be content with your pay.* | 《路加福音》3:14 | **不要以强暴待人……自己有钱粮就当知足** | 不要以强暴待人，也不要讹诈人，自己有钱粮就当知足 |
+| *The body is the temple of the Holy Ghost.* | 《哥林多前书》6:19 | **身子就是圣灵的殿** | 身子就是圣灵的殿 |
+| *Given to all who ask him ... given all he has to the poor* | 《马太福音》5:42 / 《路加福音》18:22 | **有求你的，就给他** / **变卖你一切所有的，分给穷人** | 倾其所有，在任何场合都对穷人有求必应 |
+| *Hard sayings* | 《约翰福音》6:60 | **这话甚难，谁能听呢** | 难解的话 |
+| *The mortification of that desire* | 《罗马书》8:13 / 《歌罗西书》3:5 | **治死** | 绝对抵制这一欲望 |
+| *He’s done it to me, so I’ll do the same to him.*（化用《箴言》） | 《箴言》24:29 | 原句：**人怎样待我，我也怎样待他**；路易斯化用，作“他怎样待我，我也怎样待他” | 人若犯我我必犯人 |
+| *The magistrate’s use of the sword* | 《罗马书》13:4 / 《彼得前书》2:14 | **他不是空空地佩剑** / **君王所派罚恶赏善的臣宰** | 行政长官用剑 |
