@@ -48,7 +48,9 @@ classic-translations/
 │   │   └── …                  # 文件构成同 02-membership
 │   ├── 06-is-theology-poetry/   # 《神学是诗吗？》（旧译《神学是诗？》）
 │   │   └── …                  # 文件构成同 02-membership
-│   └── 07-why-i-am-not-a-pacifist/  # 《我为何不是和平主义者》（旧译《我缘何不是和平主义者》）
+│   ├── 07-why-i-am-not-a-pacifist/  # 《我为何不是和平主义者》（旧译《我缘何不是和平主义者》）
+│   │   └── …                  # 文件构成同 02-membership
+│   └── 08-on-forgiveness/     # 《论饶恕》（旧译《论赦免》）
 │       └── …                  # 文件构成同 02-membership
 ├── templates/
 │   ├── reader.html            # 三栏逐段对照研读器模板（含4套主题、全文检索、抽屉注释、分栏开关）
@@ -62,6 +64,7 @@ classic-translations/
     ├── the-weight-of-glory.html  # 《荣耀之重》逐段对照研读本（含畅读译本栏）
     ├── is-theology-poetry.html   # 《神学是诗吗？》逐段对照研读本（含畅读译本栏）
     ├── why-i-am-not-a-pacifist.html  # 《我为何不是和平主义者》逐段对照研读本（含畅读译本栏）
+    ├── on-forgiveness.html    # 《论饶恕》逐段对照研读本（含畅读译本栏）
     └── articles/              # 各篇 Markdown 文稿的静态副本（构建时同步输出，供网页直接访问与下载）
 ```
 
@@ -87,7 +90,7 @@ python3 build.py
 | 五 | *Is Theology Poetry?* | 1944 | **神学是诗吗？** | 五 神学是诗？ | `OEBPS/Text/Section0012.xhtml` | `Section0013.xhtml` | **已完成** (`06-is-theology-poetry`) |
 | 六 | *The Inner Ring* | 1944 | **核心圈** | 六 话圈内 | `OEBPS/Text/Section0014.xhtml` | `Section0015.xhtml` | **已完成** (`01-the-inner-ring`) |
 | 七 | *Membership* | 1945 | **互为肢体** | 七 和而不同 | `OEBPS/Text/Section0016.xhtml` | `Section0017.xhtml` | **已完成** (`02-membership`) |
-| 八 | *On Forgiveness* | 1947 | 论饶恕 | 八 论赦免 | `OEBPS/Text/Section0018.xhtml` | `Section0019.xhtml` | 待译 |
+| 八 | *On Forgiveness* | 1947 | **论饶恕** | 八 论赦免 | `OEBPS/Text/Section0018.xhtml` | `Section0019.xhtml` | **已完成** (`08-on-forgiveness`) |
 | 九 | *A Slip of the Tongue* | 1956 | 说走了嘴 | 九 说漏了嘴 | `OEBPS/Text/Section0020.xhtml` | `Section0021.xhtml` | 待译 |
 
 注：每篇在 EPUB 中占两个文件，前一个只有篇名页（内含指向篇名注[1]的角标），后一个同时包含正文与篇末注释（正文角标 `#wN` 对应文末注释 `#mN`）。

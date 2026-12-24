@@ -1,0 +1,161 @@
+{
+  "id": "08-on-forgiveness",
+  "slug": "on-forgiveness",
+  "order": 8,
+  "book_chapter": "第八篇",
+  "title_en": "On Forgiveness",
+  "title_old_zh": "论赦免",
+  "title_new_zh": "论饶恕",
+  "author": "C. S. Lewis",
+  "author_zh": "C. S. 路易斯",
+  "year": "1947",
+  "occasion": "1947年8月应欧文神父之请，为教区杂志而作（当时未能刊出，1975年首次发表）",
+  "old_translator": "邓军海",
+  "old_year": "2016",
+  "old_source": "2016 华东师范大学出版社《荣耀之重》",
+  "en_source": "HarperCollins 2009 年电子版第八章（文本同 1980 年增订版；逐段与旧译核对，改正排印误字一处）",
+  "critiques": [
+    {
+      "term": "forgive, excuse / 饶恕与原谅；excuse（名词）/ 理由（而非“借口”）",
+      "loc": "篇名 & 第 1–7 段 (#01–#07)",
+      "en": "I am asking Him not to forgive me but to excuse me. / If you had a perfect excuse, you would not need forgiveness / God knows all the real excuses very much better than we do / really good excuses",
+      "old_zh": "我并非求祂赦免我（forgive me），而是求祂原谅我（excuse me）。 / 要是你有一个完美借口，你就不再需要赦免 / 一切真正可原谅之处，神比我们清楚得多 / 真正的好借口",
+      "diff": "（1）forgive 兼说神饶恕人与人饶恕人。“赦免”多指有权柄的一方免人的罪，说“赦免唠叨的妻子”便不合适；和合本《马太福音》6:14–15 说到这两面，用的都是“饶恕”，新译从之，只有信经那一条照通行译文作“罪得赦免”（见注 2）。（2）名词 excuse 本身不分真假，“借口”却专指假托的理由，“完美借口”“真正的好借口”便自相矛盾；旧译又时而改作“可原谅之处”，读者看不出说的是同一件东西。新译统一作“可原谅的理由”，“不可原谅”与“不可饶恕”也由此分得清楚。"
+    },
+    {
+      "term": "some amount of excuse / 几分理由（而非“大量借口”）；consists in / 其实就是（而非“包含着”）",
+      "loc": "第 3 段 (#03)",
+      "en": "there usually is some amount of excuse, some “extenuating circumstances.” / very often really consists in asking God to accept our excuses / we often make a mistake both about God’s forgiveness of our sins and about the forgiveness we are told to offer",
+      "old_zh": "常常有大量借口，大量的“情有可原”（extenuating circumstances） / 其实往往就包含着求神接受我们的借口 / 这两种赦免我们都搞错了",
+      "diff": "some amount of 是“多少有几分”，旧译作“大量”，分量说反了。路易斯的意思是：正因为理由通常确有几分，人才容易拿这几分去遮掩剩下的罪。consist in 是“在于、就是”，不是“包含”：我们所谓的“求神饶恕”，往往从头到尾就是求神接受理由，并不是其中夹带了一些。同段有两处 often 说的是“常常弄错”“常常是在求祂做另一件事”，旧译都略去，成了一概“都搞错了”。"
+    },
+    {
+      "term": "take us to Himself again / 重新接纳我们（而非“再喜欢我们”）",
+      "loc": "第 5 段 (#05)",
+      "en": "from thinking that God will not take us to Himself again unless He is satisfied that some sort of case can be made out in our favour",
+      "old_zh": "源于我们以为，神不会再喜欢我们，除非找到某些有利证据，令神满意。",
+      "diff": "take us to Himself 是“接纳我们归祂”，说的是罪人与神重新和好；旧译作“喜欢我们”，似误看作 take to（喜欢上），和好便成了好恶。make out a case 是法庭上的说法，指举出理由使主张成立；is satisfied that 是“确信”，不是“令神满意”（见注 10）。路易斯批评的正是这种想法：把神当作听取辩护的审判官，辩得有理才肯收留；而饶恕恰恰从无理可辩的地方开始。"
+    },
+    {
+      "term": "You may be mistaken / 也许还想错了；humble souls / 谦卑的灵魂；must / 想必",
+      "loc": "第 4 段 (#04)",
+      "en": "You may be mistaken in thinking so, and anyway, if they are really all right, the doctor will know that. / Often He must know many excuses that we have never thought of, and therefore humble souls will, after death, have the delightful surprise",
+      "old_zh": "你这样想，就错了。话说回来，要是它们确实都好好的，医生也会知道。 / 常有之事是，祂知道很多我们从未思及的可原谅之处，因而那些卑微的灵魂，在死后会惊喜地发现",
+      "diff": "（1）may be mistaken 是“也许想错了”：你自以为没有毛病的腿和眼，说不定也有毛病。这正与上文括号里的“我们以为”相应：自以为可以原谅的，未必真可以原谅。旧译作“你这样想，就错了”，成了断定，与下一句“要是它们确实都好好的”也接不上。（2）humble 是“谦卑的”：因为谦卑，才会把自己的罪看得偏重，死后才有那份惊喜；“卑微的”说的是地位低下，这层因果便断了。（3）must 表示推断，即“想必”，旧译略去。"
+    },
+    {
+      "term": "apparent guilt / 表面上的罪责（而非“明显罪责”）；sins against me / 对我所犯的罪",
+      "loc": "第 6 段 (#06)",
+      "en": "even if ninety-nine per cent of his apparent guilt can be explained away by really good excuses / as regards other men’s sins against me it is a safe bet (though not a certainty) that the excuses are better than I think",
+      "old_zh": "即便他的明显罪责，百分之九十九能拿真正的好借口开脱 / 至于他人的罪，十有八九就是（尽管并不确定），可原谅之处比我所想的要多",
+      "diff": "apparent 在此是“看似、表面上的”，不是“明显的”：那百分之九十九起初看来是他的罪，其实有很好的理由，所以才解释得过去；若是“明显”的罪责，就不该开脱了。全段的意思也系于此：真有理由的，归原谅管；饶恕从剩下的百分之一开始。other men’s sins against me 限于别人“对我”所犯的罪，旧译漏去“对我”，成了评断一切他人的罪。better 说的是理由比我以为的好，不是“多”。"
+    },
+    {
+      "term": "where we stand / 所处的地位（而非“立场”）；God means what He says / 神说的话是当真的",
+      "loc": "第 7 段 (#07)",
+      "en": "by remembering where we stand, by meaning our words when we say in our prayers each night / God means what He says / the incessant provocations of daily life",
+      "old_zh": "只有藉谨记我们的立场，藉说到做到我们每晚祈祷时所说的话 / 神说到做到 / 日常生活中连绵不绝的挑衅",
+      "diff": "where we stand 指我们在神面前的处境：自己就是蒙了饶恕的人，好比《马太福音》18:23–35 里被免了大笔债的仆人；“立场”说的是主张，放在这里便没有着落。meaning our words 与 means what He says 前后呼应：我们说“如同我们免了人的债”，要当真；因为神说不饶恕人就得不到饶恕，是当真的。“说到做到”讲的是事后履行，不是说话时是否真心。provocations 是惹人恼怒的事，未必是存心“挑衅”。"
+    },
+    {
+      "term": "emphatically stated / 着重申明；polishing it up / 时时擦亮",
+      "loc": "第 1、2 段 (#01, #02)",
+      "en": "it was emphatically stated by our Lord / very easily slips away if we don’t keep on polishing it up",
+      "old_zh": "我们的主设身处地，讲了这一点。 / 如果我们不戒慎恐惧，它很容易悄悄溜走。",
+      "diff": "emphatically 是“着重地、郑重地”，旧译作“设身处地”，似误看作 empathetically。主祷文之后，主随即从正反两面又申明一遍（见注 4），路易斯说“没有哪一部分比这更清楚”，依据就在这里；换成“设身处地”，这层分量便没有了。polishing it up 是把器物擦亮：信念久不擦拭便会暗淡，所以每次上教堂都要重说一遍信经，与上文正相应。“戒慎恐惧”说的是心存敬畏，不是这个意思。"
+    },
+    {
+      "term": "“Yes, you have done this thing” / “不错，这件事你是做了”",
+      "loc": "第 3 段 (#03)",
+      "en": "Forgiveness says “Yes, you have done this thing, but I accept your apology; I will never hold it against you",
+      "old_zh": "赦免说：“好了，虽然你做出此事，但我接受你的道歉；我不会记仇",
+      "diff": "Yes 在此是坐实其事：饶恕先要承认，这件事确实做了；原谅则说，其实不能怪你。两者的分别，从第一个字就开始了。旧译作“好了”，口气像在劝人不必再提，“你做出此事”又退成让步的从句，饶恕便显得近于不予追究，跟路易斯要与它分开的“原谅”混到了一处。第 5 段“定睛直视那罪”，第 6 段“你要饶恕的，恰恰就是这件事”，都承此而来。never 是“决不”，也比“不会”重。"
+    },
+    {
+      "term": "和合本经文、旧注订误与英文校勘",
+      "loc": "全篇 & 旧译注[1][2][3]",
+      "en": "forgive us our trespasses as we forgive those that trespass against us / you are trying to make out that [that] there was really no cheating or no bullying",
+      "old_zh": "免我们的债，如同我们免了人的债 / 路易斯于1947年8月28日交稿，欧文神父将之收入教区杂志。",
+      "diff": "（1）经文措辞依和合本：主祷文一句，英文引自《公祷书》，用“过犯”；中文照和合本作“债”（太6:12，见注 17）。（2）旧注订误：本文当年并未刊出，欧文神父在刊出之前已调往别处，1975 年才首次发表（见注 1）；所引《马太福音》实为 6:9–15（旧作 9—13 节）；所引《诗篇撷思》末句漏译“不单”（见注 3）。（3）英文据 HarperCollins 2009 年电子版校核，改正第 6 段排印误字一处（that 重出）。旧译把原书第 1、2 段并作一段，今依英文分开。"
+    }
+  ],
+  "paragraphs": [
+    {
+      "num": 1,
+      "section_title": "§1–2 · 信经里的一句话：相信罪得赦免，并不容易",
+      "section_title_en": "§1–2 · A Line in the Creed, Harder to Believe Than It Looks",
+      "en": "We say a great many things in church (and out of church too) without thinking of what we are saying. For instance, we say in the Creed “I believe in the forgiveness of sins.” I had been saying it for several years before I asked myself why it was in the Creed. At first sight it seems hardly worth putting in. “If one is a Christian,” I thought, “of course one believes in the forgiveness of sins. It goes without saying.” But the people who compiled the Creed apparently thought that this was a part of our belief which we needed to be reminded of every time we went to church. And I have begun to see that, as far as I am concerned, they were right. To believe in the forgiveness of sins is not nearly so easy as I thought. Real belief in it is the sort of thing that very easily slips away if we don’t keep on polishing it up.",
+      "old_zh": "我们在教会内（在教会外也是）所说的很多话，都未曾想过到底在说些什么。[fn:1]比如，我们在《信经》（<i>Creed</i>）里说“我信罪得赦免”。在自问它缘何会载入信经之前，我已经说了好多年。乍一看，它并不值得载入。“一个人要是基督徒，”我想，“他当然信罪得赦免。这还用说？”但那些编纂信经的人显然认为，这是我们每次去教会时都要提醒自己的信念之一。我也开始明白，就我而论，他们是对的。信罪得赦免，并不像我想的那般容易。对罪得赦免的真正信仰，恰好属于这类事物：如果我们不戒慎恐惧，它很容易悄悄溜走。[fn:3]",
+      "new_zh": "我们在教堂里（出了教堂也一样）说许许多多的话，却并没有想过自己在说什么[fn:1]。例如，我们在信经里说：“我信罪得赦免。”[fn:2]这句话我说了好几年，才问自己，信经里为什么要有它。乍看起来，它似乎不大值得写进去。“一个人既是基督徒，”我想，“当然相信罪得赦免。这是不用说的。”但编定信经的人看来却认为，我们所信的这一部分，是每次去教堂都需要有人提醒的。而我已经开始明白，就我自己而言，他们是对的。相信罪得赦免，远不像我以为的那么容易。真正的相信，正是这样一种东西：若不时时擦亮，它很容易就会溜走[fn:3]。",
+      "fluent_zh": "我们在教堂里说的许多话，都是随口说出，并没有想过自己在说什么；出了教堂也一样[fn:1]。譬如信经里有一句：“我信罪得赦免。”[fn:2]我说了好几年，才想到问问自己，信经里为什么要有这一句。乍一看，它似乎不大值得写进去。我当时想：“既是基督徒，当然相信罪得赦免，这还用说吗？”可是编定信经的人看来并不这样想；他们认为，我们所信的这一条，每次去教堂都需要有人提醒。我也渐渐明白，就我自己而言，他们是对的。相信罪得赦免，远不像我以为的那么容易。真正的相信，若不时时擦亮，很容易就悄悄溜走了[fn:3]。"
+    },
+    {
+      "num": 2,
+      "en": "We believe that God forgives us our sins; but also that He will not do so unless we forgive other people their sins against us. There is no doubt about the second part of this statement. It is in the Lord’s Prayer; it was emphatically stated by our Lord. If you don’t forgive you will not be forgiven. No part of His teaching is clearer, and there are no exceptions to it. He doesn’t say that we are to forgive other people’s sins provided they are not too frightful, or provided there are extenuating circumstances, or anything of that sort. We are to forgive them all, however spiteful, however mean, however often they are repeated. If we don’t, we shall be forgiven none of our own.",
+      "old_zh": "我们信，神赦免我们的罪；但是，除非我们赦免他人对我们所犯的罪，否则神不会赦免我们的罪。这一陈述的后半部分，毋庸置疑。它写入主祷文；我们的主设身处地，讲了这一点。[fn:4]如果你不赦免，你也将得不到赦免。祂的教导再明白不过，而且概莫能外。祂并未说，我们要赦免他人的罪，只要罪不太可怕，或只要情有可原，或只要有诸如此类的情况。我们要赦免全部的罪，无论如何可恶，如何可鄙，如何一犯再犯。要是我们没能赦免，我们自己的任何罪也就得不到赦免。",
+      "new_zh": "我们相信神饶恕我们的罪；但也相信，除非我们饶恕别人对我们所犯的罪，否则祂就不会饶恕我们。这句话的后一半，是毫无疑问的。它就在主祷文里，我们的主又着重申明过[fn:4]。你若不饶恕，就得不到饶恕。祂的教导，没有哪一部分比这更清楚，而且没有例外。祂并没有说，只有在别人的罪不太可怕，或者情有可原[fn:5]，或者诸如此类的条件下，我们才应当饶恕。我们要把它们全都饶恕，无论多么恶毒，多么卑鄙，重犯多少次[fn:6]。若不这样，我们自己的罪，就一样也得不到饶恕。",
+      "fluent_zh": "我们相信神饶恕我们的罪；我们也相信，别人得罪了我们，我们若不饶恕，神也就不饶恕我们。这后半句是毫无疑问的：主祷文里有它，我们的主又着重申明过[fn:4]。你不饶恕，就得不到饶恕。主的教导，再没有比这更清楚的了，而且没有例外。祂并没有说，别人的罪总要不太可怕，总要情有可原[fn:5]，总要合乎诸如此类的条件，我们才去饶恕。我们要统统饶恕，无论多么恶毒，多么卑鄙，重犯了多少次[fn:6]。若不这样，我们自己的罪，也就一样都得不到饶恕。"
+    },
+    {
+      "num": 3,
+      "section_title": "§3 · 求饶恕，还是求原谅",
+      "section_title_en": "§3 · Asking to Be Forgiven, or Asking to Be Excused?",
+      "en": "Now it seems to me that we often make a mistake both about God’s forgiveness of our sins and about the forgiveness we are told to offer to other people’s sins. Take it first about God’s forgiveness. I find that when I think I am asking God to forgive me I am often in reality (unless I watch myself very carefully) asking Him to do something quite different. I am asking Him not to forgive me but to excuse me. But there is all the difference in the world between forgiving and excusing. Forgiveness says “Yes, you have done this thing, but I accept your apology; I will never hold it against you and everything between us two will be exactly as it was before.” But excusing says “I see that you couldn’t help it or didn’t mean it; you weren’t really to blame.” If one was not really to blame then there is nothing to forgive. In that sense forgiveness and excusing are almost opposites. Of course, in dozens of cases, either between God and man, or between one man and another, there may be a mixture of the two. Part of what seemed at first to be the sins turns out to be really nobody’s fault and is excused; the bit that is left over is forgiven. If you had a perfect excuse, you would not need forgiveness; if the whole of your action needs forgiveness, then there was no excuse for it. But the trouble is that what we call “asking God’s forgiveness” very often really consists in asking God to accept our excuses. What leads us into this mistake is the fact that there usually is some amount of excuse, some “extenuating circumstances.” We are so very anxious to point these out to God (and to ourselves) that we are apt to forget the really important thing; that is, the bit left over, the bit which the excuses don’t cover, the bit which is inexcusable but not, thank God, unforgivable. And if we forget this, we shall go away imagining that we have repented and been forgiven when all that has really happened is that we have satisfied ourselves with our own excuses. They may be very bad excuses; we are all too easily satisfied about ourselves.",
+      "old_zh": "因而在我看来，关于神赦免我们的罪及我们被教导去赦免他人的罪，这两种赦免我们都搞错了。首先说说神的赦免。我发现，我自认为在求神赦免我之时，实际上（除非我对自己保持警醒）在求祂做另外的事情。我并非求祂赦免我（forgive me），而是求祂原谅我（excuse me）。然而，赦免与原谅之间，有天壤之别。赦免说：“好了，虽然你做出此事，但我接受你的道歉；我不会记仇，我们之间一切将和好如初。”原谅则说：“我明白你情非得已或并非蓄意；确实不能归咎于你。”要是确实不能归咎于某人，那就无所谓赦免了。这样说来，赦免与原谅几乎就是相反两极。当然，在很多情况下，无论是人神之间，还是人与人之间，二者可能混杂。一些罪，初看是罪，最终确实并非任何人之过错，从而得到原谅；剩下的那些罪，就是赦免的事了。要是你有一个完美借口，你就不再需要赦免；要是你的全部行为都需赦免，那么就无可原谅。而麻烦的是，我们所谓的“求神赦免”，其实往往就包含着求神接受我们的借口。使我们陷于这一错误的乃是这一事实，即常常有大量借口，大量的“情有可原”（extenuating circumstances）。我们非常急于向神（及我们自身）指出这些情有可原，以至于我们容易忘记那真正重要的事情；也即忘记了剩下的那些，无法找借口的那些，无法原谅但感谢神并非无法赦免的那些。要是我们忘记了这一点，我们就会臆想，我们已经悔改而且已得赦免，而实际所发生的一切，只不过是我们用自己的借口自我满意（satisfy ourselves）而已。借口可能非常蹩脚，却依然易于自我满意。",
+      "new_zh": "在我看来，有两种饶恕，我们都常常弄错：一是神饶恕我们的罪，一是我们奉命去饶恕别人的罪。先说神的饶恕。我发现，当我以为自己在求神饶恕我的时候，其实常常（除非我十分小心地留意自己）是在求祂做一件完全不同的事。我不是在求祂饶恕（forgive）我，而是在求祂原谅（excuse）我[fn:7]。但饶恕与原谅，有天壤之别。饶恕说：“不错，这件事你是做了，但我接受你的道歉；我决不会为它记恨你，你我之间，一切都会跟从前完全一样。”原谅却说：“我明白，你是由不得自己，或者并不是有意的；其实不能怪你。”如果其实不能怪这个人，那就没有什么要饶恕的。在这个意义上，饶恕与原谅几乎是相反的。当然，在许许多多的情形里，无论是神与人之间，还是人与人之间，两者可能混在一起。起初看来是罪的，有一部分后来发现其实谁都没有错，便得了原谅；剩下的那一点，则得了饶恕。你若有十足的理由（excuse）可得原谅，就不需要饶恕；你的行为若整个都需要饶恕，那就没有什么可原谅的理由。但麻烦在于，我们所谓的“求神饶恕”，往往其实就是求神接受我们的理由[fn:8]。使我们犯这个错误的，是这样一个事实：通常总有几分可原谅的理由，总有几分“情有可原”。我们太急于把这些指给神看（也指给自己看），以致容易忘记那真正要紧的，就是剩下的那一点，那些理由遮盖不到的那一点，那不可原谅、但感谢神并非不可饶恕的一点。而我们若忘了这个，走开的时候就会以为，自己已经悔改，已经蒙了饶恕，其实不过是我们用自己的理由，使自己满意了。那些理由也许非常糟糕；我们对自己，实在太容易满意了。",
+      "fluent_zh": "在我看来，神饶恕我们的罪，我们奉命饶恕别人的罪，这两样我们都常常弄错。先说神的饶恕。我发现，我自以为在求神饶恕，其实往往（除非我十分留心自己）是在求祂做另一件事，一件截然不同的事。我求的不是饶恕，而是原谅[fn:7]。可是饶恕与原谅，有天壤之别。饶恕说：“不错，这件事是你做的，但我接受你的道歉；我决不会为这事记恨你，你我之间，一切都会跟从前一模一样。”原谅却说：“我明白，你是由不得自己，或者并非有意；其实不能怪你。”既然其实不能怪谁，也就没有什么要饶恕的。照这个意思说，饶恕与原谅几乎正好相反。当然，无论神与人之间，还是人与人之间，有许许多多的情形，两样可能是掺在一起的。起初看来是罪的，有一部分到头来谁也不能怪，这一部分便得了原谅；剩下的那一点，则得了饶恕。你若有十足的理由可得原谅，便用不着饶恕；你做的事若从头到尾都需要饶恕，那就没有什么理由可得原谅。麻烦的是，我们所谓“求神饶恕”，往往其实就是求神接受我们的理由[fn:8]。我们所以会弄错，是因为可原谅的理由通常总有几分，“情有可原”之处通常也总有一些。我们急着把这些指给神看，也指给自己看，便容易忘了那真正要紧的，就是剩下的那一点：理由遮盖不了它；它不可原谅，但感谢神，并非不可饶恕。忘了这个，我们走开的时候就会以为，自己已经悔改，已经蒙了饶恕，其实不过是拿自己的理由，叫自己满意了。那些理由也许糟糕得很；可我们对自己，实在太容易满意了。"
+    },
+    {
+      "num": 4,
+      "section_title": "§4–5 · 两个补救的办法：把不可原谅的那一点带到神面前",
+      "section_title_en": "§4–5 · Two Remedies: Take Him the Inexcusable Bit",
+      "en": "There are two remedies for this danger. One is to remember that God knows all the real excuses very much better than we do. If there are real “extenuating circumstances” there is no fear that He will overlook them. Often He must know many excuses that we have never thought of, and therefore humble souls will, after death, have the delightful surprise of discovering that on certain occasions they sinned much less than they had thought. All the real excusing He will do. What we have got to take to Him is the inexcusable bit, the sin. We are only wasting time by talking about all the parts which can (we think) be excused. When you go to a doctor you show him the bit of you that is wrong—say, a broken arm. It would be a mere waste of time to keep on explaining that your legs and eyes and throat are all right. You may be mistaken in thinking so, and anyway, if they are really all right, the doctor will know that.",
+      "old_zh": "对此危险，有两种补救办法。其一是谨记，一切真正可原谅之处，神比我们清楚得多。要是真的“情非得已”，也就不必担怕祂看不见。常有之事是，祂知道很多我们从未思及的可原谅之处，因而那些卑微的灵魂，在死后会惊喜地发现，在某些场合他们的罪比他们所想的要轻得多。一切可原谅之处，祂都会原谅。我们必须带到祂面前的是那不可原谅之处，即罪。喋喋不休那些（我们以为）可原谅之处，只是在浪费时间。看医生时，你给他看的是你那出了毛病的地方——比如，折了胳膊。不停地解释说，你的腿和眼和嗓子都没问题，你真是在浪费时间。你这样想，就错了。话说回来，要是它们确实都好好的，医生也会知道。",
+      "new_zh": "对付这种危险，有两个补救的办法。一个是记住：一切真正可原谅的理由，神都比我们清楚得多。如果真有“情有可原”之处，不必担心祂会忽略。祂想必常常知道许多我们从来没有想到过的理由，所以谦卑的灵魂死后会又惊又喜地发现，在某些时候，自己犯的罪比原先以为的要轻得多。真正该原谅的，祂都会原谅。我们必须带到祂面前的，是那不可原谅的一点，就是罪。去谈论所有那些（我们以为）可以原谅的部分，只是浪费时间。你去看医生，给他看的是你身上有毛病的那一处——比如说，一条折断的胳膊[fn:9]。若是不停地解释说，你的腿、眼睛和喉咙都没有毛病，那就纯粹是浪费时间。你这样想，也许还想错了；而且不管怎样，如果它们真的没有毛病，医生自会知道。",
+      "fluent_zh": "要防备这种危险，有两个办法。一个是记住：凡是真正可原谅的理由，神都比我们清楚得多。若真有“情有可原”之处，不用担心祂会看漏。许多理由我们从来没有想到，祂想必倒常常知道；所以谦卑的灵魂死后会又惊又喜，发现自己有些时候犯的罪，比原先以为的轻得多。真正该原谅的，祂自会一一原谅。我们必须带到祂面前的，是那不可原谅的一点，就是罪。至于那些（我们以为）可以原谅的部分，说来说去，只是浪费时间。你去看医生，给他看的是有毛病的那一处，譬如一条折断的胳膊[fn:9]。若是反反复复地解释，你的腿、眼睛、喉咙都好好的，那纯粹是浪费时间。你这样想，也许还想错了；何况真要是好好的，医生自会知道。"
+    },
+    {
+      "num": 5,
+      "en": "The second remedy is really and truly to believe in the forgiveness of sins. A great deal of our anxiety to make excuses comes from not really believing in it, from thinking that God will not take us to Himself again unless He is satisfied that some sort of case can be made out in our favour. But that would not be forgiveness at all. Real forgiveness means looking steadily at the sin, the sin that is left over without any excuse, after all allowances have been made, and seeing it in all its horror, dirt, meanness, and malice, and nevertheless being wholly reconciled to the man who has done it. That, and only that, is forgiveness, and that we can always have from God if we ask for it.",
+      "old_zh": "第二个补救方法就是，真心实意信罪得赦免。我们之所以急于寻找借口，绝大程度上，源于我们其实不信罪得赦免，源于我们以为，神不会再喜欢我们，除非找到某些有利证据，令神满意。但是，那就一点都不是赦免了。真正的赦免意味着，直面罪。只剩下罪，再也没了借口，该体谅处都体谅过了。直面罪，看到它的全部可怕、肮脏、卑鄙及恶毒。虽如此，却仍与犯此罪之人彻底和好。这才是赦免，也唯有这才是赦免。要是我们求神，我们总能得到它。",
+      "new_zh": "第二个补救的办法，是真真正正地相信罪得赦免。我们急于替自己找理由，在很大程度上是因为并不真正相信这一条，是因为以为，除非神确信多少能替我们辩出几分理来[fn:10]，否则祂就不会重新接纳我们。但那就根本不是饶恕了。真正的饶恕，是定睛直视那罪，那在一切可体谅的都体谅过之后、仍然剩下的、没有任何理由可以原谅的罪，看清它全部的可怕、肮脏、卑鄙和恶毒，却仍然与犯了这罪的人完全和好[fn:11]。这才是饶恕，也只有这才是饶恕；而这样的饶恕，我们若是祈求，就总能从神得着。",
+      "fluent_zh": "另一个办法，是真真正正地相信罪得赦免。我们急于替自己找理由，很大程度上是因为并不真信这一条，总以为神非得确信，多少还能替我们辩出几分理来[fn:10]，才肯重新接纳我们。可那样就根本不是饶恕了。真正的饶恕，是把一切能体谅的都体谅过之后，定睛直视那剩下的、没有任何理由可以原谅的罪，看清它全部的可怕、肮脏、卑鄙和恶毒，却仍然与犯了这罪的人完全和好[fn:11]。这才是饶恕，也唯有这才是饶恕；而这样的饶恕，我们只要向神祈求，就总能得着。"
+    },
+    {
+      "num": 6,
+      "section_title": "§6–7 · 饶恕别人：从剩下的那百分之一开始",
+      "section_title_en": "§6–7 · Forgiving Other People: The One Per Cent Left Over",
+      "en": "When it comes to a question of our forgiving other people, it is partly the same and partly different. It is the same because, here also, forgiving does not mean excusing. Many people seem to think it does. They think that if you ask them to forgive someone who has cheated or bullied them you are trying to make out that there was really no cheating or no bullying. But if that were so, there would be nothing to forgive. They keep on replying, “But I tell you the man broke a most solemn promise.” Exactly: that is precisely what you have to forgive. (This doesn’t mean that you must necessarily believe his next promise. It does mean that you must make every effort to kill every taste of resentment in your own heart—every wish to humiliate or hurt him or to pay him out.) The difference between this situation and the one in which you are asking God’s forgiveness is this. In our own case we accept excuses too easily; in other people’s we do not accept them easily enough. As regards my own sins it is a safe bet (though not a certainty) that the excuses are not really so good as I think; as regards other men’s sins against me it is a safe bet (though not a certainty) that the excuses are better than I think. One must therefore begin by attending to everything which may show that the other man was not so much to blame as we thought. But even if he is absolutely fully to blame we still have to forgive him; and even if ninety-nine per cent of his apparent guilt can be explained away by really good excuses, the problem of forgiveness begins with the one per cent of guilt which is left over. To excuse what can really produce good excuses is not Christian charity; it is only fairness. To be a Christian means to forgive the inexcusable, because God has forgiven the inexcusable in you.",
+      "old_zh": "至于我们赦免他人的问题，情况部分相同，部分不同。之所以相同，也是因为赦免并不意味着原谅。许多人仿佛以为赦免就是原谅。他们想，要是你请他们赦免某位曾诳骗或曾欺辱他们的人，那你就是试图证明并无诳骗或欺辱。若真是这样，那么就无所谓赦免了。他们一再重复：“可是，我告诉你，那人违背了一项最最庄严的承诺。”一点没错，那正是你必须赦免的。（这并不意味着，你必须相信他的下一个承诺。而是意味着，你必须竭尽全力消除你内心的任何一丝仇恨——任何去羞辱他、伤害他或报复他的想头。）此情境与你求神赦免的情境，其不同则是这样：自己有过犯，我们太过容易找到借口；他人有过犯，我们却不大容易接受其借口。关于我自己的罪，十有八九就是（尽管并不确定），可原谅之处其实并非如我所想的那样多；至于他人的罪，十有八九就是（尽管并不确定），可原谅之处比我所想的要多。因而，我们必须开始留意，能够表明他人并非如我们所想的那般糟糕的那些事情。即便错全在他，我们依然必须赦免他；即便他的明显罪责，百分之九十九能拿真正的好借口开脱，赦免的问题就从留下的那百分之一的罪责那里开始。原谅那真正情有可原之事，并非基督教之仁爱（charity）；它只是公平（fairness）。作一名基督徒意味着，赦免那不可原谅者，因为神已经赦免你的不可原谅之处。",
+      "new_zh": "说到我们饶恕别人的问题，情形有一部分相同，有一部分不同。相同，是因为在这里，饶恕同样不等于原谅。许多人似乎以为等于。他们以为，你若请他们饶恕某个骗过他们或欺凌过他们的人，你就是想说，其实并没有欺骗，也没有欺凌。但如果真是那样，就没有什么要饶恕的了。他们一再回答：“可是我告诉你，那人违背了一个极其郑重的诺言。”一点不错：你要饶恕的，恰恰就是这件事。（这并不是说，你就一定要相信他的下一个诺言。但这的确是说，你必须尽一切努力，消灭自己心里的每一丝怨恨——每一个想羞辱他、伤害他或报复他的念头[fn:12]。）这种情形与你求神饶恕的情形，不同之处在于：在自己的事上，我们接受理由太容易；在别人的事上，我们接受理由又不够容易。说到我自己的罪，十有八九（虽然不能说一定），那些理由其实没有我以为的那么好；说到别人对我所犯的罪，十有八九（虽然不能说一定），那些理由比我以为的要好。所以，凡是可能表明那人并不像我们所想的那样该受责怪的事，我们都必须首先留意。但即使完完全全是他的错，我们仍然必须饶恕他；即使他表面上的罪责，有百分之九十九可以用确实很好的理由解释过去，饶恕的问题，也要从剩下的那百分之一的罪责开始。原谅那确实拿得出好理由的，并不是基督徒的爱心，只不过是公道。做基督徒，意味着饶恕那不可原谅的，因为神已经饶恕了你身上那不可原谅的[fn:13]。",
+      "fluent_zh": "说到我们饶恕别人，情形有同有异。相同的是，在这里，饶恕也不等于原谅。许多人却似乎以为是一回事。有人骗过他们，或者欺凌过他们，你请他们饶恕，他们就以为你是想说，其实并没有人骗他们，也没有人欺凌他们。可果真如此，也就没有什么要饶恕的了。他们一再回答：“可是我告诉你，那人许下了极其郑重的诺言，却背弃了。”一点不错，你要饶恕的，恰恰就是这件事。（这并不是说，他的下一个诺言，你也一定要相信。但这的确是说，你必须尽一切努力，把自己心里的怨恨消灭干净，一丝不留；凡是想羞辱他、伤害他、报复他的念头，都在其内[fn:12]。）不同的是，轮到自己，我们接受理由太容易；轮到别人，我们接受起来又不够容易。我自己犯的罪，十有八九（虽然不能说一定），理由其实没有我以为的那么好；别人对我犯的罪，十有八九（虽然不能说一定），理由比我以为的要好。所以我们必须先处处留意，看有什么可能表明，那人并不像我们所想的那样该怪。但就算完完全全是他的错，我们仍然必须饶恕他；就算他表面上的罪责，百分之九十九都能用确实很好的理由解释过去，饶恕的问题，也要从剩下的那百分之一开始。确实拿得出好理由的，加以原谅，那不是基督徒的爱心，不过是公道。做基督徒，就是要饶恕那不可原谅的，因为神已经饶恕了你身上那不可原谅的[fn:13]。"
+    },
+    {
+      "num": 7,
+      "en": "This is hard. It is perhaps not so hard to forgive a single great injury. But to forgive the incessant provocations of daily life—to keep on forgiving the bossy mother-in-law, the bullying husband, the nagging wife, the selfish daughter, the deceitful son—how can we do it? Only, I think, by remembering where we stand, by meaning our words when we say in our prayers each night “forgive us our trespasses as we forgive those that trespass against us.” We are offered forgiveness on no other terms. To refuse it is to refuse God’s mercy for ourselves. There is no hint of exceptions and God means what He says.",
+      "old_zh": "这很难。赦免一桩大伤害，或许倒并不难。可是，赦免日常生活中连绵不绝的挑衅——一再赦免霸道的婆婆、暴横的丈夫、唠叨的妻子、自私的女儿、撒谎的儿子——我们如何能够做到？我想，只有藉谨记我们的立场，藉说到做到我们每晚祈祷时所说的话：“免我们的债，如同我们免了人的债”。欲得赦免，别无他途。拒绝如此，就是拒绝神对我们的垂怜。这里毫无例外，而且神说到做到。",
+      "new_zh": "这很难。饶恕一次重大的伤害，也许还不那么难。但要饶恕日常生活中接连不断、惹人恼怒的事——要一再地饶恕专横的婆婆或岳母、欺凌人的丈夫、唠叨的妻子、自私的女儿、说谎的儿子[fn:14]——我们怎么做得到呢[fn:15]？我想，只有记住自己处在什么地位[fn:16]，只有在每晚祷告说“免我们的债，如同我们免了人的债”[fn:17]的时候，把自己说的话当真。神肯饶恕我们，只有这一个条件，没有别的条件[fn:18]。不肯饶恕人，就是拒绝神对我们自己的怜悯。这里丝毫没有暗示可以有例外，而神说的话，是当真的。",
+      "fluent_zh": "这很难。饶恕一次重大的伤害，也许倒还不那么难。可日常生活里惹人恼怒的事接连不断，专横的婆婆、欺凌人的丈夫、唠叨的妻子、自私的女儿、说谎的儿子[fn:14]，要一再地饶恕他们，我们怎么做得到呢[fn:15]？我想，只有记住自己处在什么地位[fn:16]，只有每晚祷告说“免我们的债，如同我们免了人的债”[fn:17]的时候，句句当真。神肯饶恕我们，条件只有这一个，再没有别的[fn:18]。不肯饶恕人，就是拒绝神对我们自己的怜悯。这里丝毫没有可以例外的暗示，而神说话，是当真的。"
+    }
+  ],
+  "footnotes": {
+    "1": "据沃尔特·胡珀（Walter Hooper）为 1980 年增订版《荣耀之重》所写的导言，本文是应帕特里克·欧文神父（Father Patrick Kevin Irwin, 1907–1965）之请而写的，1947 年 8 月 28 日寄给他，预备登在剑桥郡索斯顿（Sawston）圣马利亚堂的教区杂志上。不料还没有刊出，欧文就调往威斯贝奇（Wisbech）的圣奥古斯丁堂了。1975 年，欧文的家人把手稿存入牛津大学博德利图书馆（Bodleian Library），胡珀才知道有这篇文章；同年首次发表于文集 Fern-seed and Elephants and Other Essays on Christianity（London: Fount/Collins, 1975），1980 年编入本书。（按：旧译注说欧文神父“将之收入教区杂志”，与此不合。）",
+    "2": "此处的“信经”指《使徒信经》（Apostles’ Creed），圣公会《公祷书》规定早祷与晚祷时由会众诵念。这一条通行中译作“我信罪得赦免”，文中凡指这一条的地方都照用；其余的 forgive 与 forgiveness，一律译作“饶恕”。路易斯用同一个词兼说神饶恕人和人饶恕人，和合本《马太福音》6:14–15 说到这两面，用的也都是“饶恕”；“赦免”则多指有权柄的一方免人的罪，用在婆媳、夫妻之间便不合适。（按：旧译通篇作“赦免”。）",
+    "3": "旧译注引路易斯《诗篇撷思》（Reflections on the Psalms, 1958）第三章相参，大意是：饶恕谈何容易；好比那个老笑话，“你才戒烟一次，我戒了十二次”，路易斯说自己对某个人也是这样，饶恕过他不知多少次；怨恨刚刚平息，过一星期，某个联想又触动旧伤，便照样烧起来。所以要饶恕弟兄七十个七次，不单是为了四百九十次冒犯，也是为了同一次冒犯。（曾珍珍译，台北：雅歌出版社，1995，第 25 页。按：旧译注所引末句作“不是为了四百九十次的冒犯，而是一次的冒犯”，漏了原文的“不单”。）这段话说的是饶恕别人，也可与第 7 段对看。",
+    "4": "《马太福音》6:12（和合本神版）：“免我们的债，如同我们免了人的债。”主祷文刚完，主随即从正反两面又申明一遍（6:14–15）：“你们饶恕人的过犯，你们的天父也必饶恕你们的过犯；你们不饶恕人的过犯，你们的天父也必不饶恕你们的过犯。”又见《马太福音》18:35、《马可福音》11:25、《路加福音》6:37。（按：原文 emphatically 是“着重地、郑重地”；旧译作“设身处地”，似误看作 empathetically。旧译注把所引经文标作 9—13 节，实为 9—15 节。）",
+    "5": "extenuating circumstances 本是法律用语，指可以据以减轻罪责的情节。中文的“情有可原”也出自讼案：《后汉书·霍谞传》载，霍谞十五岁时，替被诬下狱的舅舅宋光申诉，先引春秋之义“原情定过”，又说“光之所坐，情既可原”；“原”就是推究情由，加以体谅。第 3、4 段加引号的“情有可原”，原文都是这个词。（按：旧译在第 4 段改作“情非得已”，读者便看不出是同一个词。）",
+    "6": "《马太福音》18:21–22（和合本神版）：“那时，彼得进前来，对耶稣说：‘主啊，我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？’耶稣说：‘我对你说，不是到七次，乃是到七十个七次。’”又《路加福音》17:4：“倘若他一天七次得罪你，又七次回转，说：‘我懊悔了’，你总要饶恕他。”",
+    "7": "forgive（饶恕）与 excuse（原谅）是全篇立论所系的一对词。excuse 作动词，是因为情有可原而不加责怪；作名词，指可以使人免受责怪的理由，可真可假，可好可坏，译文作“可原谅的理由”，上下文清楚时只说“理由”；下文的 inexcusable，作“不可原谅的”。日常汉语里“原谅”常与“饶恕”混用，英语的 excuse me 与 forgive me 也是如此，路易斯正是要把两者分开。他在《痛苦的奥秘》（The Problem of Pain, 1940）第八章还分辨过饶恕与姑息（condone）：姑息是对恶视而不见，当它是好的；饶恕却不但要有人给，还要有人受，不肯认罪的人，就无从接受饶恕。旧译题解【译按】也说：“恰如我们时常混淆事出有因与有理有据，以为找到原因（cause）就找到理由（reason）；我们也时常混淆原谅与赦免，混淆情有可原与求神赦免。”",
+    "8": "《公祷书》早祷与晚祷开头的劝众文，恰好是提醒会众不要这样：不可在全能的神面前掩饰、遮盖自己的罪，当以谦卑、痛悔、顺服的心承认，好得着赦免。参《箴言》28:13（和合本神版）：“遮掩自己罪过的，必不亨通；承认离弃罪过的，必蒙怜恤。”又《约翰一书》1:8–9：“我们若说自己无罪，便是自欺，真理不在我们心里了。我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”",
+    "9": "参《路加福音》5:31–32（和合本神版）：“无病的人用不着医生；有病的人才用得着。我来本不是召义人悔改，乃是召罪人悔改。”路易斯的比喻大概由此而来（推断）。",
+    "10": "原文 some sort of case can be made out in our favour，是法庭上的说法：make out a case 指举出理由，使主张得以成立；is satisfied that 在这里是“确信”。照这种想法，神是听取辩护的审判官，辩得有理，才肯放过。take us to Himself 是“接纳我们归祂”；《约翰福音》14:3“接你们到我那里去”，英王钦定本作 receive you unto myself，说法相近。（按：旧译作“神不会再喜欢我们”，似误看作 take to，即“喜欢上”。）",
+    "11": "恨罪而爱罪人，是教会历来的教导；奥古斯丁《书信》第 211 封就叮嘱修女们，纠正别人的过失时，要爱那人而恨那罪。路易斯在《返璞归真》卷三第七章说，他有很长时间觉得这种区分是钻牛角尖，后来才想到，有一个人他向来就是这样对待的，就是他自己。（参汪咏梅译本，华东师范大学出版社，2007，第 120–121 页。）本书《荣耀之重》第 15 段也说，爱心“对罪有深切的痛感，却仍然爱那罪人”。旧译题解【译按】说：“赦免，意味着直面罪，意味着恨罪，爱罪人。”",
+    "12": "《哥林多前书》13:5（和合本神版）论爱，有“不计算人的恶”一语，可与此相参。",
+    "13": "参《以弗所书》4:32（和合本神版）：“并要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。”又《歌罗西书》3:13：“倘若这人与那人有嫌隙，总要彼此包容，彼此饶恕；主怎样饶恕了你们，你们也要怎样饶恕人。”",
+    "14": "mother-in-law 兼指婆婆与岳母。《返璞归真》卷三第七章劝人学习饶恕，不妨先从比盖世太保容易的人练起，例如丈夫或妻子、父母或儿女，为他们在过去一星期里做过或说过的某件事；这里则说到另一面：一桩重大的伤害也许还不那么难，难的是天天如此。《魔鬼家书》第三封里，大鬼正是教小鬼让母子二人养成彼此厌烦的习惯，天天互相扎几针。（按：旧译作“连绵不绝的挑衅”；provocations 在此指惹人恼怒的事，未必是存心挑衅。）",
+    "15": "路易斯自己在这件事上也下过多年工夫。1963 年 7 月，他写信给一位美国妇人说，几星期前忽然发觉，自己终于饶恕了童年时那个残酷的校长；他为此努力了好些年，每次以为做到了，过一星期左右又得从头来过；还说，饶恕人与蒙饶恕其实是同一件事。（《书信集》Collected Letters 第三卷，London: HarperCollins, 2006，第 1438 页。）身后出版的《致马尔科姆的信：论祷告》（Letters to Malcolm, 1964；台译《飞鸿 22 帖》）第 20 帖也记着，他在祷告中忽然发觉，自己真的饶恕了一个人，那是他努力了三十多年要饶恕的。",
+    "16": "where we stand 指我们在神面前的处境：自己就是欠了债、蒙了饶恕的人。参《马太福音》18:23–35 的比喻：仆人欠主人一千万银子，主人动了慈心，免了他的债；他出来遇见一个欠他十两银子的同伴，却不肯宽容，把那人下在监里。（按：旧译作“立场”，那是指人所持的主张，意思不合。）",
+    "17": "《马太福音》6:12。路易斯引的是《公祷书》的主祷文，用的是“过犯”（trespasses）；英王钦定本《马太福音》6:12 作“债”（debts），和合本也作“债”，中文教会诵念主祷文多用这一句，译文照用。《路加福音》11:4（和合本神版）作：“赦免我们的罪，因为我们也赦免凡亏欠我们的人。”",
+    "18": "《返璞归真》卷三第七章讲到同一句祷文，说法几乎一样：其中丝毫没有暗示，神肯按别的条件饶恕我们。"
+  }
+}

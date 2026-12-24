@@ -64,6 +64,12 @@
 | **Simpliciter / Secundum quid** | **单纯的 / 某种条件下的**（保留拉丁文） | 本身 / 特定 | 经院逻辑的一对术语。 |
 | **Minimising interpretation** | **淡化的解释** | 简化诠解 | 把主的要求往轻里说，不是“简化”。 |
 | **Patristic / Doctors** | **教父的 / 圣师** | 爱国 / 博士们 | Doctors 指教会尊奉的大神学家，如奥古斯丁、阿奎那。 |
+| **Forgiveness / To forgive** | **饶恕**（信经作“罪得赦免”） | 赦免 | 兼指神饶恕人与人饶恕人，依和合本《马太福音》6:14–15；“赦免”多指有权柄的一方免人的罪。 |
+| **To excuse / An excuse / Inexcusable** | **原谅 /（可原谅的）理由 / 不可原谅的** | 原谅 / 借口、可原谅之处 / 不可原谅的 | 与“饶恕”成对，不可混用；名词 excuse 本身不分真假，不作“借口”。 |
+| **Extenuating circumstances** | **情有可原** | 情有可原 / 情非得已 | 法律用语，指可据以减轻罪责的情节；前后须用同一译法。 |
+| **To make out a case / To be satisfied that** | **辩出几分理 / 确信** | 找到某些有利证据 / 令神满意 | 法庭用语。 |
+| **Christian charity vs. Fairness** | **基督徒的爱心 vs. 公道** | 基督教之仁爱 vs. 公平 | 原谅确有理由的，只是公道；饶恕不可原谅的，才是爱心。 |
+| **Resentment** | **怨恨** | 仇恨 | 指受了伤害而记在心里的恼恨；“仇恨”对译 hatred。 |
 
 ---
 
@@ -115,3 +121,5 @@
 | *The mortification of that desire* | 《罗马书》8:13 / 《歌罗西书》3:5 | **治死** | 绝对抵制这一欲望 |
 | *He’s done it to me, so I’ll do the same to him.*（化用《箴言》） | 《箴言》24:29 | 原句：**人怎样待我，我也怎样待他**；路易斯化用，作“他怎样待我，我也怎样待他” | 人若犯我我必犯人 |
 | *The magistrate’s use of the sword* | 《罗马书》13:4 / 《彼得前书》2:14 | **他不是空空地佩剑** / **君王所派罚恶赏善的臣宰** | 行政长官用剑 |
+| *Forgive us our trespasses as we forgive those that trespass against us.*（《公祷书》主祷文） | 《马太福音》6:12 | **免我们的债，如同我们免了人的债** | 免我们的债，如同我们免了人的债 |
+| *If you don’t forgive you will not be forgiven.*（撮述《马太福音》） | 《马太福音》6:15 | 原句：**你们不饶恕人的过犯，你们的天父也必不饶恕你们的过犯**；路易斯撮述，作“你若不饶恕，就得不到饶恕” | 如果你不赦免，你也将得不到赦免 |
