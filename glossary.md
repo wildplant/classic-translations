@@ -39,6 +39,19 @@
 | **More than a Person** | **不止是一个位格** | 神比人大 | Person 大写，指位格；背景是三位一体论。 |
 | **Presumption**（人与人之间） | **放肆** | 偏见 | 指相处时的僭越；与“绝望”对举时仍作“妄恃自矜”，见上。 |
 | **Vere latitat** | **真实地隐藏着**（保留拉丁文） | 隐藏 | 化用圣体赞美诗《Adoro te devote》，以基督隐藏在圣餐中，来说祂隐藏在邻舍里。 |
+| **Poetical truth** | **诗的真理** | 诗性真实 | 指诗所给予的那一种“真”。 |
+| **Aesthetic / imaginative enjoyment vs. Intellectual assent** | **审美的（想象的）享受 vs. 理智的认同** | 审美之乐、想象之乐 vs. 知性同意 | 《神学是诗吗？》的核心对举：“喜欢”与“信以为真”，须成对使用。 |
+| **Scientific Outlook / Scientific cosmology / World picture** | **科学世界观 / 科学宇宙论 / 世界图景** | 科学图景 / 科学宇宙论 / 世界图景 | 指威尔斯一路的宏大神话，不等于科学本身；三者分译，不混用。 |
+| **Myth became Fact** | **神话成为事实** | 神话成为事实 | 与“神成为人”对举，动词同用“成为”，以见两句话的相似。 |
+| **Humiliation** | **降卑** | 降卑 | 基督论用语（腓2:7–8）；路易斯以神话“降卑”成为事实与之平行。 |
+| **Illumination** | **光照** | 启示 | 与“照亮一切生在世上的人”（约1:9）的光一线相承；“启示”留给 revelation。 |
+| **Animism** | **泛灵论** | 物活论 | 指相信万物有灵；“物活论”对译 hylozoism，是另一种学说。 |
+| **Anthropomorphism** | **神人同形论**（泛指意象时作“拟人的”） | 拟人论 | 教会史上主张神有人形、受过谴责的教义。 |
+| **Universal evolutionism / Emergent evolution / Special creation** | **普遍进化论 / 突现进化 / 特创论** | 宇宙进化论 / 层创进化论 / 创世论 | 普遍进化论把“由低到高”当作万事万物的公式；特创论主张物种分别受造，不等于“神创造世界”。 |
+| **Reason / Inference / Thought laws** | **理性 / 推论 / 思维法则** | 理性 / 推论、推理 / 思维法则 | “理性论证”的关键词；inference 统一作“推论”。 |
+| **The claims of Christ** | **基督的宣称** | 基督之呼召 | 指基督关于自己的宣称，是“三难论证”的前提。 |
+| **Sub-Christian** | **未及基督教的** | 准基督的 | 指尚未达到基督教，不是“近似基督教”。 |
+| **To prove (a sum)** | **验算** | 证明 | 算术用语。 |
 
 ---
 
@@ -75,3 +88,10 @@
 | *Torrens voluptatis* | 《诗篇》36:8（武加大 35:9） | **乐河的水** | 乐河之水 |
 | *The body was made for the Lord.* | 《哥林多前书》6:13 | **身子不是为淫乱，乃是为主** | 身体为主而造 |
 | *Our great Captain* | 《希伯来书》2:10 | **使救他们的元帅** | 我们伟大的主 |
+| *The heart is deceitful.* | 《耶利米书》17:9 | **人心比万物都诡诈** | 心想〔heart〕总是靠不住 |
+| *Gods whom he created in his own image*（反用《创世记》） | 《创世记》1:27 | 原句：**神就照着自己的形像造人**；路易斯反用其语，说人照着自己的形像造神 | 他照自己的形象创造了充满敌意的诸神 |
+| *Lighteneth every man* | 《约翰福音》1:9 | **照亮一切生在世上的人** | 照亮一切生在世上的人 |
+| *The Truth is incarnate.* | 《约翰福音》1:14 | **道成了肉身** | 真理就是道成肉身 |
+| *Christ emptied Himself of His glory to be Man.* | 《腓立比书》2:7 | **虚己，取了奴仆的形像，成为人的样式** | 基督牺牲祂的荣耀降卑为人 |
+| *The sun standing still upon Ajalon* | 《约书亚记》10:12–13 | **日头啊，你要停在基遍；月亮啊，你要止在亚雅仑谷**（路易斯把两句并作了一句） | 太阳止在亚雅仑谷 |
+| *Sit at the right hand of the Father* | 《马可福音》16:19 | **坐在神的右边** | 坐在圣父右边 |

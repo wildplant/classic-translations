@@ -44,7 +44,9 @@ classic-translations/
 │   │   └── …                  # 文件构成同 02-membership
 │   ├── 04-transposition/      # 《高下移调》（旧译《高下转换》）
 │   │   └── …                  # 文件构成同 02-membership
-│   └── 05-the-weight-of-glory/  # 《荣耀之重》（旧译《荣耀之重》）
+│   ├── 05-the-weight-of-glory/  # 《荣耀之重》（旧译《荣耀之重》）
+│   │   └── …                  # 文件构成同 02-membership
+│   └── 06-is-theology-poetry/   # 《神学是诗吗？》（旧译《神学是诗？》）
 │       └── …                  # 文件构成同 02-membership
 ├── templates/
 │   ├── reader.html            # 三栏逐段对照研读器模板（含4套主题、全文检索、抽屉注释、分栏开关）
@@ -56,6 +58,7 @@ classic-translations/
     ├── learning-in-war-time.html  # 《战时求学》逐段对照研读本（含畅读译本栏）
     ├── transposition.html     # 《高下移调》逐段对照研读本（含畅读译本栏）
     ├── the-weight-of-glory.html  # 《荣耀之重》逐段对照研读本（含畅读译本栏）
+    ├── is-theology-poetry.html   # 《神学是诗吗？》逐段对照研读本（含畅读译本栏）
     └── articles/              # 各篇 Markdown 文稿的静态副本（构建时同步输出，供网页直接访问与下载）
 ```
 
@@ -78,7 +81,7 @@ python3 build.py
 | 二 | *Learning in War-Time* | 1939 | **战时求学** | 二 战时求学 | `OEBPS/Text/Section0006.xhtml` | `Section0007.xhtml` | **已完成** (`03-learning-in-war-time`) |
 | 三 | *Why I Am Not a Pacifist* | 1940 | 我为何不是和平主义者 | 三 我缘何不是和平主义者 | `OEBPS/Text/Section0008.xhtml` | `Section0009.xhtml` | 待译 |
 | 四 | *Transposition* | 1944 | **高下移调** | 四 高下转换 | `OEBPS/Text/Section0010.xhtml` | `Section0011.xhtml` | **已完成** (`04-transposition`) |
-| 五 | *Is Theology Poetry?* | 1944 | 神学是诗吗？ | 五 神学是诗？ | `OEBPS/Text/Section0012.xhtml` | `Section0013.xhtml` | 待译 |
+| 五 | *Is Theology Poetry?* | 1944 | **神学是诗吗？** | 五 神学是诗？ | `OEBPS/Text/Section0012.xhtml` | `Section0013.xhtml` | **已完成** (`06-is-theology-poetry`) |
 | 六 | *The Inner Ring* | 1944 | **核心圈** | 六 话圈内 | `OEBPS/Text/Section0014.xhtml` | `Section0015.xhtml` | **已完成** (`01-the-inner-ring`) |
 | 七 | *Membership* | 1945 | **互为肢体** | 七 和而不同 | `OEBPS/Text/Section0016.xhtml` | `Section0017.xhtml` | **已完成** (`02-membership`) |
 | 八 | *On Forgiveness* | 1947 | 论饶恕 | 八 论赦免 | `OEBPS/Text/Section0018.xhtml` | `Section0019.xhtml` | 待译 |
