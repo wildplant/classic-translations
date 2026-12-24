@@ -285,6 +285,7 @@
 
         /* Paragraph Selector */
         .select-para {
+            max-width: 100%;
             font-family: var(--font-sans);
             font-size: 12.5px;
             padding: 5px 10px;
@@ -355,7 +356,7 @@
         .critique-body {
             margin-top: 18px;
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(360px, 100%), 1fr));
             gap: 16px;
         }
 
@@ -598,7 +599,7 @@
             position: absolute;
             bottom: 125%;
             left: 50%;
-            transform: translateX(-50%);
+            transform: translateX(calc(-50% + var(--shift, 0px)));
             background: var(--bg-card);
             color: var(--text-main);
             border: 1px solid var(--border-color);
@@ -613,25 +614,25 @@
             font-weight: 400;
             z-index: 100;
             pointer-events: none;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.2s, visibility 0.2s;
+            display: none; /* not visibility: a merely invisible tooltip still widens the page */
         }
 
         .fn-tooltip::after {
             content: "";
             position: absolute;
             top: 100%;
-            left: 50%;
+            left: calc(50% - var(--shift, 0px));
             margin-left: -5px;
             border-width: 5px;
             border-style: solid;
             border-color: var(--bg-card) transparent transparent transparent;
         }
 
-        .fn-ref:hover .fn-tooltip {
-            opacity: 1;
-            visibility: visible;
+        /* Touch screens have no hover: a tap opens the drawer instead */
+        @media (hover: hover) {
+            .fn-ref:hover .fn-tooltip {
+                display: block;
+            }
         }
 
         /* Footnote Drawer Sidebar */
@@ -809,7 +810,7 @@
                 display: none;
             }
             .control-container {
-                flex-direction: column;
+                flex-flow: column nowrap;
                 align-items: stretch;
             }
         }
@@ -964,6 +965,16 @@
             });
         }
         initFootnoteTooltips();
+
+        // Keep a tooltip on screen when its note sits near an edge
+        document.addEventListener('mouseover', (e) => {
+            const tooltip = e.target.closest('.fn-ref')?.querySelector('.fn-tooltip');
+            if (!tooltip) return;
+            tooltip.style.setProperty('--shift', '0px');
+            const box = tooltip.getBoundingClientRect();
+            const edge = document.documentElement.clientWidth - 8;
+            tooltip.style.setProperty('--shift', Math.max(8 - box.left, Math.min(0, edge - box.right)) + 'px');
+        });
 
         document.addEventListener('click', (e) => {
             const fnEl = e.target.closest('.fn-ref');

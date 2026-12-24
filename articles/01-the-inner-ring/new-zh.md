@@ -84,7 +84,7 @@
 
 [^7]: 路易斯原刊本作“the economic motive and the erotic motive”（经济动机与爱欲/性欲动机），紧接着下一句说“The lust for the esoteric”（对圈内秘辛的贪恋）。旧译所据底本将 erotic 误植为 esoteric，故旧译注云“暗讽弗洛伊德主义用性爱动机（esoteric motive）解释一切”。新译据原刊勘正。
 
-[^8]: 路易斯在《地狱来鸿》（《魔鬼家书》）第12封信中借老鬼斯ครู泰普之口说：“通往地狱的那条最稳妥的路，是一条平缓的下坡路——坡度柔和，脚下松软，没有急转弯，没有里程碑，也没有指路牌。”（Indeed the safest road to Hell is the gradual one—the gentle slope, soft underfoot, without sudden turnings, without milestones, without signposts.）
+[^8]: 路易斯在《地狱来鸿》（《魔鬼家书》）第12封信中借老鬼斯克鲁泰普之口说：“通往地狱的那条最稳妥的路，是一条平缓的下坡路——坡度柔和，脚下松软，没有急转弯，没有里程碑，也没有指路牌。”（Indeed the safest road to Hell is the gradual one—the gentle slope, soft underfoot, without sudden turnings, without milestones, without signposts.）
 
 [^9]: 原文为 Danaids，典出希腊神话，指阿尔戈斯国王达那俄斯（Danaus）的49个女儿，通称“达那伊得斯”。达那俄斯有50个女儿，其兄长埃古普托斯的50个儿子欲强娶她们为妻。婚礼前夕，达那俄斯给每个女儿一把匕首，命她们在新婚之夜刺死丈夫。唯独长女许珀耳涅斯特拉动了怜悯之心，放走了丈夫；其余49个女儿因弑夫罪在冥府受罚，被迫永远用无底的漏筛（或漏坛）打水（attempting to fill sieves with water）。旧译化用汉语成语作“竹篮打水”，新译还原为“用漏筛打水”。
 
